@@ -84,4 +84,4 @@ No build step.
 - Black hole image: [NASA / Chandra](https://www.nasa.gov/mission_pages/chandra/news/black-hole-image-makes-history).
 - SDSS telescope image: [Sloan Foundation](https://sloan.org/programs/research/sloan-digital-sky-survey).
 
-Contact: <mapoftheuniverse.net@gmail.com>
+Contact: <scientificviz.lab@gmail.com>
